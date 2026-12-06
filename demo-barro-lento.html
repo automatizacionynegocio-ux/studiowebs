@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barro Lento · Diseño de muestra</title>
+<meta name="description" content="Diseño de muestra de StudioWebs: tienda online de cerámica artesanal con catálogo, fichas completas, vista rápida y carrito.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálido, honesto y sin prisa, como el taller de un ceramista
+   IDEA: la estantería del taller: piezas a la vista con su etiqueta escrita a mano
+   PICTURE: un jarrón girando en el torno, con las estrías de barro moviéndose
+   COLOUR and TYPE: barro #c8673f, crema #f4ece0, verde salvia #6f8a6c, tierra oscura #2e2620; Young Serif + Karla
+   LAYOUT: estantería de productos como protagonista, información de compra siempre a la vista */
+:root{color-scheme:light;--bg:#f4ece0;--bg2:#ebe0cf;--ink:#2e2620;--mut:#6d5f53;--clay:#c8673f;--clay2:#a9502c;--sage:#6f8a6c;--line:rgba(46,38,32,.14);--card:#fbf6ee}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.05;text-wrap:balance}
+a{color:var(--clay2)}html{scroll-behavior:smooth;scroll-padding-top:80px}
+.wrap{max-width:1220px;margin:0 auto;padding:0 max(5vw,18px)}.band{padding:clamp(64px,9vw,120px) 0}
+.kick{font-weight:600;font-size:14px;color:var(--clay2);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px 999px 999px 999px;font:700 15px Karla,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--ink);color:var(--bg);transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:var(--clay2)}.btn.cl{background:var(--clay);color:#fff}.btn.cl:hover{background:var(--clay2)}.btn.ol{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.demo{background:var(--sage);color:#fff;font-size:13px;text-align:center;padding:8px 16px;font-weight:500}
+.hd{position:sticky;top:0;z-index:40;background:rgba(244,236,224,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font:400 23px "Young Serif",serif;color:var(--ink);text-decoration:none}.logo svg{width:30px;height:30px}
+.nv{display:flex;align-items:center;gap:26px;font-weight:500;font-size:15px}.nv a.l{text-decoration:none;color:var(--mut)}.nv a.l:hover{color:var(--ink)}
+@media(max-width:760px){.nv a.l{display:none}}
+.cartb{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:none;font:700 15px Karla,sans-serif;color:var(--ink);cursor:pointer}
+.cartb b{min-width:22px;height:22px;border-radius:11px;background:var(--clay);color:#fff;font-size:12px;display:grid;place-items:center;padding:0 6px}.cartb b.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.4)}}
+.strip{background:var(--ink);color:#efe3d2;font-size:14px}.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;padding-top:10px;padding-bottom:10px}.strip span{display:inline-flex;gap:8px;align-items:center}.strip span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--clay)}
+</style>
+<div class="demo">Diseño de muestra creado por StudioWebs. Tienda ficticia: piezas y precios son de ejemplo.</div>
+<header class="hd"><div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M9 4h12l-1 4c4 2 6 6 6 11a11 11 0 0 1-22 0c0-5 2-9 6-11z" fill="#c8673f"/><path d="M8 15h14" stroke="#f4ece0" stroke-width="1.5"/></svg>Barro Lento</a>
+<nav class="nv" aria-label="Principal"><a class="l" href="#ofertas">Ofertas</a><a class="l" href="#tienda">Tienda</a><a class="l" href="#taller">El taller</a><a class="l" href="#cuidados">Cuidados</a><button class="cartb" id="openCart" aria-label="Abrir carrito">Carrito <b id="cnt">0</b></button></nav>
+</div></header>
+<div class="strip"><div class="wrap"><span>Envío 4,90 €, gratis desde 60 €</span><span>Entrega en 2–4 días laborables</span><span>Devolución gratis en 30 días</span><span>Hecho a mano en nuestro taller</span><span>2 piezas de más de 20 €: −8 € · 4 piezas: −20 €</span><span><b>BARRO10</b>: −10 % en tu primer pedido</span></div></div>
+
+<main id="top">
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(48px,7vw,96px)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(46px,6.6vw,92px);margin-bottom:24px}.hero h1 em{font-style:normal;color:var(--clay)}
+.hero .sub{color:var(--mut);font-size:19px;max-width:42ch;margin-bottom:30px}.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.wheel{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center;border-radius:48% 52% 46% 54%/52% 46% 54% 48%;background:var(--bg2);overflow:hidden;animation:blob 14s ease-in-out infinite}
+@keyframes blob{50%{border-radius:54% 46% 52% 48%/46% 54% 48% 52%}}
+.wheel svg{position:absolute;inset:0;width:100%;height:100%}
+.wheel .hv{position:absolute;left:50%;top:47%;width:78%;transform:translate(-50%,-50%);animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translate(-50%,-53%)}}
+.wheel .tag{position:absolute;right:9%;top:14%;background:var(--card);padding:10px 14px;border-radius:14px;font-size:14px;box-shadow:0 12px 30px -16px rgba(46,38,32,.5);transform:rotate(4deg)}
+.wheel .tag b{display:block;font:400 18px "Young Serif",serif}
+</style>
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+<div class="rv"><p class="kick">Cerámica hecha a mano</p><h1 id="h1">Barro hecho a mano, <em>para usar cada día.</em></h1>
+<p class="sub">Tazas, cuencos, platos y jarrones torneados uno a uno en nuestro taller. Cada pieza lleva sus medidas y sus cuidados, para que sepas exactamente lo que compras.</p>
+<div class="cta"><a class="btn cl" href="#tienda">Ver la tienda</a><a class="btn ol" href="#taller">Conocer el taller</a></div></div>
+<div class="wheel rv"><svg viewBox="0 0 400 400" aria-hidden="true"><ellipse cx="200" cy="330" rx="150" ry="28" fill="#d9c9b0"/><ellipse cx="200" cy="322" rx="128" ry="19" fill="#bfa88a"/><ellipse cx="200" cy="316" rx="116" ry="15" fill="#cdb79a"/></svg><img id="heroImg" class="hv" alt="Jarrón Ánfora de barro esmaltado" width="360" height="360"><p class="tag">Pieza única<b>Jarrón Ánfora</b></p></div>
+</div></section>
+
+<style>
+.shop .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:24px}.shop h2{font-size:clamp(38px,5vw,64px)}
+.fil{display:flex;flex-wrap:wrap;gap:8px}.fil button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:none;font:600 15px Karla,sans-serif;color:var(--ink);cursor:pointer;transition:all .25s}.fil button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sort{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--mut)}.sort select{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font:500 15px Karla,sans-serif;color:var(--ink);padding:0 12px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.pc{background:var(--card);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;animation:pin .5s both}@keyframes pin{from{opacity:0;transform:translateY(14px)}}
+.pv{position:relative;aspect-ratio:1/1;background:radial-gradient(120% 80% at 50% 20%,#f7f0e5,#e9dcc8 70%);cursor:pointer;border:0;padding:0;width:100%;display:block;overflow:hidden}.pv img{width:100%;height:100%;display:block;opacity:0}.pv img.ld,.pv img:not([data-r]){opacity:1;transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1)}.pv img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.pc:hover .pv img{transform:scale(1.05)}
+.pv .qv{position:absolute;left:50%;bottom:12px;transform:translate(-50%,8px);opacity:0;background:var(--card);border-radius:999px;padding:8px 14px;font:700 13px Karla,sans-serif;color:var(--ink);transition:all .3s;white-space:nowrap}.pc:hover .qv,.pv:focus-visible .qv{opacity:1;transform:translate(-50%,0)}
+.bdg{position:absolute;left:12px;top:12px;font:700 12px Karla,sans-serif;padding:5px 10px;border-radius:999px;background:var(--ink);color:var(--bg)}.bdg.u{background:var(--clay)}
+.pi{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.pi .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.pi h3{font-size:19px}.pi .pr{font-weight:700;white-space:nowrap}
+.spec{font-size:13px;color:var(--mut)}.ok{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--sage);font-weight:600}.ok span.no{color:#a5402a}
+.st{font-size:13px;font-weight:600;color:var(--clay2)}.bdg.ofb{left:auto;right:12px;background:var(--clay);color:#fff}.pi .pr{display:flex;flex-direction:column;align-items:flex-end;line-height:1.25}.pi .pr s{color:var(--mut);font-weight:500;font-size:.8em}.pi .pr em{font-style:normal;color:var(--clay2)}.it .pr s{color:var(--mut);font-weight:500;font-size:13px}
+.cp{display:flex;gap:6px}.cp input{flex:1;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);padding:0 16px;font:500 15px Karla,sans-serif;color:var(--ink)}.cp button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:none;font:700 14px Karla,sans-serif;cursor:pointer;color:var(--ink)}.promo{font-size:12px;font-weight:700;color:var(--clay2);background:rgba(200,103,63,.1);border-radius:8px;padding:4px 8px;align-self:flex-start;margin:0}.phint{margin:0;padding:10px 22px;font-size:14px;font-weight:600;color:var(--clay2);background:rgba(200,103,63,.08);border-bottom:1px solid var(--line)}.phint:empty{display:none}.cpm{font-size:13px;color:var(--sage);min-height:1em;margin:0}.sav{font-size:14px;color:var(--sage);font-weight:600;margin:0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.dots{display:flex;gap:6px}.dots button{width:22px;height:22px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0}.dots button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.pi .add{margin-top:auto;min-height:44px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font:700 14px Karla,sans-serif;cursor:pointer;transition:background .25s}.pi .add:hover{background:var(--clay2)}.pi .add.done{background:var(--sage)}
+@media(max-width:480px){.pi{padding:12px}.pi h3{font-size:16px}.pi .r{flex-direction:column;gap:2px}.pi .pr{flex-direction:row;align-items:baseline;gap:6px}}
+</style>
+<style>
+.of{background:var(--clay);color:#fff;padding:clamp(48px,7vw,88px) 0}.of .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px}
+.of h2{font-size:clamp(38px,5vw,64px)}.of .kick{color:#ffe2cf}.of p.l{color:#ffe7d9;max-width:44ch;margin-top:10px}
+.cd{display:flex;gap:8px}.cd div{background:rgba(46,38,32,.25);border-radius:16px;padding:10px 12px;min-width:64px;text-align:center}.cd b{display:block;font:400 30px/1 "Young Serif",serif}.cd small{font-size:12px;color:#ffe2cf}
+.of .grid .pc{color:var(--ink)}
+</style>
+<section class="of" id="ofertas" aria-labelledby="of-t"><div class="wrap">
+<div class="top rv"><div><p class="kick">Ofertas de la semana</p><h2 id="of-t">Hasta un 20 % menos, solo esta semana.</h2><p class="l">Piezas seleccionadas con descuento hasta el domingo a medianoche. Además, en piezas de más de 20 €: llévate 2 y ahorra 8 €, llévate 4 y ahorra 20 €.</p></div>
+<div class="cd" id="cd" aria-label="Tiempo que queda de ofertas"></div></div>
+<div class="grid" id="ofg"></div>
+</div></section>
+<section class="band shop" id="tienda" aria-labelledby="sh-t"><div class="wrap">
+<div class="top rv"><div><p class="kick">Tienda</p><h2 id="sh-t">Piezas para tu mesa</h2></div>
+<label class="sort">Ordenar <select id="sort"><option value="r">Recomendado</option><option value="a">Precio: menor a mayor</option><option value="d">Precio: mayor a menor</option></select></label></div>
+<div class="fil rv" id="fil" role="group" aria-label="Categoría" style="margin-bottom:22px"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.tl{background:var(--ink);color:#efe3d2}.tl h2{font-size:clamp(38px,5vw,64px);margin-bottom:14px}.tl .lead{color:#c7b8a6;max-width:52ch;margin-bottom:40px;font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps div{border-top:2px solid rgba(239,227,210,.2);padding-top:18px;position:relative}.steps div::before{content:"";position:absolute;top:-2px;left:0;height:2px;width:0;background:var(--clay);transition:width 1.2s cubic-bezier(.2,.7,.2,1)}.steps div.in::before{width:100%}
+.steps h3{font-size:22px;margin-bottom:6px}.steps p{color:#c7b8a6;font-size:15px}.steps small{display:block;color:var(--clay);font-weight:700;margin-bottom:8px}
+</style>
+<section class="band tl" id="taller" aria-labelledby="tl-t"><div class="wrap">
+<p class="kick rv" style="color:#e09a72">El taller</p><h2 id="tl-t" class="rv">De un bloque de barro a tu mesa.</h2>
+<p class="lead rv">Cada pieza pasa por nuestras manos al menos cinco veces. Por eso no hay dos iguales.</p>
+<div class="steps">
+<div class="rv"><small>Día 1</small><h3>Amasar</h3><p>Preparamos el barro para quitarle el aire.</p></div>
+<div class="rv"><small>Día 1</small><h3>Tornear</h3><p>Damos forma a cada pieza en el torno, a mano.</p></div>
+<div class="rv"><small>Días 2–7</small><h3>Secar</h3><p>Secado lento para que no se agriete.</p></div>
+<div class="rv"><small>Día 8</small><h3>Esmaltar</h3><p>Esmaltes sin plomo, aptos para alimentos.</p></div>
+<div class="rv"><small>Días 9–10</small><h3>Cocer</h3><p>Dos cocciones, la última a 1.240 °C.</p></div>
+</div>
+</div></section>
+
+<style>
+.cu .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}@media(max-width:860px){.cu .wrap{grid-template-columns:minmax(0,1fr)}}
+.cu h2{font-size:clamp(38px,5vw,64px)}.cu details{border-bottom:1px solid var(--line)}.cu summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font:400 22px "Young Serif",serif;min-height:44px}
+.cu summary::-webkit-details-marker{display:none}.cu summary::after{content:"+";color:var(--clay);font-size:28px;transition:transform .3s}.cu details[open] summary::after{transform:rotate(45deg)}.cu details p{color:var(--mut);padding-bottom:20px;max-width:60ch}
+.ft{border-top:1px solid var(--line);padding:26px 0 34px;font-size:14px;color:var(--mut)}.ft .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section class="band cu" id="cuidados" aria-labelledby="cu-t"><div class="wrap">
+<div class="rv"><p class="kick">Cuidados y compra</p><h2 id="cu-t">Todo claro antes de comprar.</h2></div>
+<div class="rv">
+<details open><summary>¿Puedo meterlas en el lavavajillas y el microondas?</summary><p>Las tazas, cuencos y platos, sí: cada ficha lo indica. Los jarrones marcados como decorativos no son aptos para alimentos.</p></details>
+<details><summary>¿Cuánto cuesta el envío y cuándo llega?</summary><p>4,90 € a toda la península, gratis a partir de 60 €. Lo preparamos en 24 horas y llega en 2–4 días laborables, bien protegido.</p></details>
+<details><summary>¿Y si llega roto o no me convence?</summary><p>Si llega rota, te enviamos otra sin coste. Si no te convence, tienes 30 días para devolverla gratis.</p></details>
+<details><summary>¿Por qué cada pieza es un poco distinta?</summary><p>Porque está hecha a mano. Pequeñas variaciones de tono y forma son la huella del torno, no un defecto.</p></details>
+</div>
+</div></section>
+</main>
+<footer class="ft"><div class="wrap"><span>© 2026 Barro Lento · Tienda ficticia</span><span>Diseño de muestra creado por <a href="/">StudioWebs</a></span></div></footer>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(46,38,32,.45);opacity:0;pointer-events:none;transition:opacity .35s;z-index:60}.ov.on{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){.drw{transition:none}}.drw{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:70;transform:translateX(105%);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,visibility .5s;display:flex;flex-direction:column;visibility:hidden}.drw.on{transform:none;visibility:visible;box-shadow:-20px 0 50px -20px rgba(46,38,32,.4)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}.dh h2{font-size:26px}
+.x{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;font-size:22px;cursor:pointer;color:var(--ink)}
+.fsh{padding:14px 22px;border-bottom:1px solid var(--line);font-size:14px}.fsh i{display:block;height:6px;border-radius:3px;background:var(--bg2);margin-top:8px;overflow:hidden}.fsh i span{display:block;height:100%;background:var(--sage);transition:width .5s}
+.items{flex:1;overflow-y:auto;padding:6px 22px}.it{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);animation:pin .4s both}
+.it .th{width:72px;height:72px;border-radius:16px;background:var(--bg2);overflow:hidden}.it .th img{width:100%;height:100%;display:block}.it h3{font-size:17px}.it small{color:var(--mut);font-size:13px;display:block}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;margin-top:6px}.qty button{width:34px;height:34px;border:0;background:none;font-size:18px;cursor:pointer;color:var(--ink)}.qty span{min-width:20px;text-align:center;font-weight:700}
+.it .pr{font-weight:700;text-align:right;white-space:nowrap}.it .rm{background:none;border:0;color:var(--mut);font:500 13px Karla,sans-serif;cursor:pointer;text-decoration:underline;padding:6px 0;display:block;margin-left:auto}
+.emp{color:var(--mut);padding:40px 0;text-align:center}
+.df{border-top:1px solid var(--line);padding:18px 22px 22px;display:grid;gap:8px}.df .r{display:flex;justify-content:space-between;font-size:15px}.df .r.t{font:400 22px "Young Serif",serif}.df .note{font-size:13px;color:var(--mut)}
+.df .msg{display:none;background:var(--card);border-left:4px solid var(--sage);padding:12px 14px;font-size:14px}.df .msg.on{display:block}
+dialog{border:0;border-radius:28px;padding:0;width:min(880px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--bg);color:var(--ink)}dialog::backdrop{background:rgba(46,38,32,.5)}
+dialog[open]{animation:dz .4s cubic-bezier(.2,.7,.2,1)}@keyframes dz{from{opacity:0;transform:translateY(20px) scale(.98)}}
+.qd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}@media(max-width:720px){.qd{grid-template-columns:minmax(0,1fr)}}
+.qd .im{background:radial-gradient(120% 80% at 50% 20%,#f7f0e5,#e9dcc8 70%);min-height:320px;position:relative;display:grid;place-items:center}.qd .im img{width:100%;max-width:440px;height:auto;display:block}
+.qd .tx{padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;gap:12px;position:relative}.qd .x{position:absolute;right:16px;top:16px}
+.qd h2{font-size:34px;padding-right:50px}.qd .pr{font:400 26px "Young Serif",serif;color:var(--clay2)}.qd p.d{color:var(--mut)}
+.qd dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:15px}.qd dt{color:var(--mut)}.qd dd{margin:0;font-weight:600}
+.sw{display:flex;gap:10px}.sw button{width:38px;height:38px;border-radius:50%;border:3px solid var(--bg);box-shadow:0 0 0 1.5px var(--line);cursor:pointer}.sw button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.qa{display:flex;gap:10px;align-items:center;margin-top:6px}.qa .qty{margin:0}.qa .btn{flex:1}
+</style>
+<div class="ov" id="ov"></div>
+<aside class="drw" id="drw" aria-label="Carrito" aria-hidden="true">
+<div class="dh"><h2>Tu carrito</h2><button class="x" id="closeCart" aria-label="Cerrar carrito">×</button></div>
+<div class="fsh" id="fsh"></div><p class="phint" id="phint"></p>
+<div class="items" id="items"></div>
+<div class="df"><form class="cp" id="cpf"><label for="cpi" class="sr">Código de descuento</label><input id="cpi" placeholder="Código de descuento" autocomplete="off"><button type="submit">Aplicar</button></form><p class="cpm" id="cpm" role="status"></p><div class="r"><span>Subtotal</span><b id="sub">0,00 €</b></div><div class="r" id="pro" hidden><span id="prol"></span><b id="prov"></b></div><div class="r" id="dsc" hidden><span>Descuento BARRO10</span><b id="dscv"></b></div><div class="r"><span>Envío</span><b id="env">—</b></div><div class="r t"><span>Total</span><span id="tot">0,00 €</span></div><p class="sav" id="sav" hidden>Ahorras <b id="savv"></b> en este pedido</p>
+<p class="note" id="eta"></p><button class="btn cl" id="checkout">Finalizar compra</button><p class="msg" id="msg">Esto es una demo: en la tienda real aquí pagarías con tarjeta, Bizum o PayPal.</p></div>
+</aside>
+<dialog id="qv" aria-label="Vista rápida"><div class="qd" id="qvc"></div></dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const GL={arena:['Arena','#e3cfae'],barro:['Barro','#b9603a'],salvia:['Salvia','#8ea589'],carbon:['Carbón','#34302c'],cobalto:['Cobalto','#2f5288'],crema:['Crema','#efe6d6'],miel:['Miel','#c7882f'],blanco:['Blanco','#f2eee6']};
+const CLAY={gres:[217,198,166],terra:[176,98,60]};
+const CATS=[['all','Todo'],['ofe','Ofertas'],['taz','Tazas y vasos'],['cue','Cuencos'],['pla','Platos'],['jar','Jarras y jarrones'],['hog','Hogar']];
+const P=[
+{id:1,o:15,c:'taz',s:'mug',n:'Taza Amanecer',p:18,sz:'9 × 8 cm · 300 ml',lv:1,mw:1,st:8,g:['arena','salvia','cobalto']},
+{id:2,c:'taz',s:'cup',n:'Pocillo sin asa',p:15,sz:'7 × 8 cm · 180 ml',lv:1,mw:1,st:12,g:['crema','carbon','miel']},
+{id:13,c:'taz',s:'esp',n:'Taza Espresso',p:14,sz:'6 × 6 cm · 90 ml',lv:1,mw:1,st:10,g:['carbon','blanco']},
+{id:14,c:'taz',s:'vaso',n:'Vaso Duna',p:16,sz:'8 × 11 cm · 250 ml',lv:1,mw:1,st:9,g:['arena','salvia']},
+{id:15,o:18,c:'taz',s:'mugL',n:'Taza grande Mañana',p:22,sz:'10 × 10 cm · 450 ml',lv:1,mw:1,st:6,g:['miel','crema','cobalto']},
+{id:12,c:'taz',s:'esp',n:'Set de 2 tazas Café',p:30,sz:'2 × 120 ml',lv:1,mw:1,st:5,g:['cobalto','carbon']},
+{id:3,o:18,c:'cue',s:'bowl',n:'Cuenco Brote',p:22,sz:'14 × 7 cm · 600 ml',lv:1,mw:1,st:6,g:['salvia','arena','cobalto']},
+{id:4,c:'cue',s:'bowlL',n:'Cuenco grande Ramen',p:32,sz:'19 × 9 cm · 1 L',lv:1,mw:1,st:3,g:['carbon','miel']},
+{id:16,o:8,c:'cue',s:'mini',n:'Cuenquito aperitivo',p:10,sz:'9 × 4 cm · 150 ml',lv:1,mw:1,st:20,g:['crema','salvia','miel']},
+{id:17,o:43,c:'cue',s:'salad',n:'Ensaladera Huerto',p:54,sz:'28 × 10 cm · 2,5 L',lv:1,mw:0,st:2,g:['salvia','blanco']},
+{id:5,c:'pla',s:'plate',n:'Plato llano Orilla',p:24,sz:'27 cm de diámetro',lv:1,mw:1,st:10,g:['crema','salvia','cobalto']},
+{id:6,c:'pla',s:'plateS',n:'Plato de postre Orilla',p:16,sz:'20 cm de diámetro',lv:1,mw:1,st:14,g:['crema','salvia']},
+{id:18,c:'pla',s:'deep',n:'Plato hondo Orilla',p:22,sz:'22 cm · 4 cm de fondo',lv:1,mw:1,st:9,g:['crema','arena']},
+{id:19,o:21,c:'pla',s:'plate',n:'Plato llano Tierra',p:26,sz:'28 cm de diámetro',lv:1,mw:1,st:7,g:['carbon','miel']},
+{id:7,c:'pla',s:'platter',n:'Fuente Mesa larga',p:46,sz:'34 cm de diámetro',lv:1,mw:0,st:2,g:['arena','carbon']},
+{id:8,o:34,c:'jar',s:'jug',n:'Jarra Fuente',p:42,sz:'1 L · 20 cm de alto',lv:1,mw:0,st:4,g:['barro','crema']},
+{id:20,c:'jar',s:'cruet',n:'Aceitera Gota',p:28,sz:'250 ml · 18 cm de alto',lv:1,mw:0,st:6,g:['blanco','salvia']},
+{id:9,c:'jar',s:'amph',n:'Jarrón Ánfora',p:68,sz:'32 cm de alto',dec:1,st:1,u:1,g:['barro']},
+{id:10,c:'jar',s:'bott',n:'Jarrón Botella',p:48,sz:'24 cm de alto',dec:1,st:3,g:['salvia','cobalto','carbon']},
+{id:21,c:'jar',s:'moon',n:'Jarrón Luna',p:74,sz:'26 cm de alto',dec:1,st:1,u:1,g:['blanco']},
+{id:22,o:15,c:'jar',s:'bud',n:'Florero mini Brote',p:19,sz:'12 cm de alto',dec:1,st:11,g:['miel','salvia','cobalto']},
+{id:11,c:'hog',s:'pot',n:'Maceta Raíz',p:29,sz:'12 × 12 cm · con plato',dec:1,st:7,g:['barro']},
+{id:23,c:'hog',s:'potL',n:'Maceta grande Raíz',p:39,sz:'18 × 17 cm · con plato',dec:1,st:4,g:['barro']},
+{id:24,c:'hog',s:'candle',n:'Vela en cuenco Fuego',p:18,sz:'9 × 7 cm · 40 h de vela',dec:1,st:8,g:['carbon','crema','salvia']}];
+const sin=Math.sin,cos=Math.cos,PI=Math.PI,pw=Math.pow;
+const SH={
+mug:{H:230,e:14,r:t=>104+7*sin(PI*t),open:1,fl:.06,g0:.1,h:[.78,.22,74,16]},
+mugL:{H:260,e:14,r:t=>118+9*sin(PI*t),open:1,fl:.06,g0:.1,h:[.8,.22,80,17]},
+esp:{H:150,e:16,r:t=>74+10*t,open:1,fl:.08,g0:.12,h:[.75,.3,48,11]},
+cup:{H:190,e:16,r:t=>76+24*pw(t,.8),open:1,fl:.07,g0:.12},
+vaso:{H:260,e:14,r:t=>82+12*t,open:1,fl:.05,g0:.1},
+bowl:{H:170,e:28,r:t=>58+176*pw(t,.55),open:1,fl:.12,g0:.16},
+bowlL:{H:210,e:28,r:t=>66+220*pw(t,.6),open:1,fl:.1,g0:.14},
+mini:{H:110,e:32,r:t=>56+150*pw(t,.55),open:1,fl:.14,g0:.2},
+salad:{H:180,e:32,r:t=>78+232*pw(t,.5),open:1,fl:.1,g0:.14},
+plate:{H:46,e:42,r:t=>t<.3?130+t/.3*26:156+(t-.3)/.7*150,open:1,fl:.3,g0:.32},
+plateS:{H:40,e:42,r:t=>t<.3?100+t/.3*20:120+(t-.3)/.7*110,open:1,fl:.3,g0:.32},
+deep:{H:80,e:40,r:t=>t<.45?96+t/.45*80:176+(t-.45)/.55*112,open:1,fl:.2,g0:.24},
+platter:{H:52,e:44,r:t=>t<.3?150+t/.3*30:180+(t-.3)/.7*150,open:1,fl:.3,g0:.32},
+jug:{H:320,e:12,r:t=>t<.78?96+78*sin(PI*Math.min(1,t/.78)*.92):Math.max(96,96+78*sin(PI*.92)-(t-.78)*120)+ (t>.9?(t-.9)*160:0),open:1,fl:.05,g0:.1,h:[.86,.42,86,16]},
+amph:{H:440,e:10,r:t=>t<.74?50+140*pw(sin(PI*Math.min(1,t/.74)*.97),.75):t<.9?46+(t-.74)*20:50+(t-.9)*230,open:1,fl:.6,g0:.08},
+bott:{H:420,e:10,r:t=>t<.55?66+96*pw(sin(PI*Math.min(1,t/.55)*.92),.9):t<.66?66+96*sin(PI*.92)-(t-.55)/.11*(66+96*sin(PI*.92)-30):28+(t>.95?(t-.95)*120:0),open:1,fl:.9,g0:.07},
+moon:{H:360,e:12,r:t=>t<.9?62+156*sin(PI*Math.min(1,t/.9)):70,open:1,fl:.8,g0:.06},
+bud:{H:230,e:12,r:t=>t<.6?52+66*sin(PI*t/.6*.95):t<.72?52+66*sin(PI*.95)-(t-.6)/.12*(52+66*sin(PI*.95)-22):22+(t>.94?(t-.94)*100:0),open:1,fl:.9,g0:.08},
+cruet:{H:330,e:11,r:t=>t<.62?70+40*sin(PI*t/.62*.9):t<.74?70+40*sin(PI*.9)-(t-.62)/.12*(70+40*sin(PI*.9)-20):20,open:1,fl:.9,g0:.08},
+pot:{H:200,e:16,r:t=>t>.87?150+16:96+54*t,open:1,fl:.82,g0:1.1,soil:1,clay:'terra'},
+potL:{H:260,e:16,r:t=>t>.88?190+18:122+70*t,open:1,fl:.82,g0:1.1,soil:1,clay:'terra'},
+candle:{H:150,e:24,r:t=>92+12*pw(t,.7),open:1,fl:.55,g0:.14,wax:1}};
+const L=[-.55,.72,.42],ln=Math.hypot(...L);L.forEach((v,i)=>L[i]=v/ln);
+const hash=(a,b)=>{const s=sin(a*12.9898+b*78.233)*43758.5453;return s-Math.floor(s)};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const cache={};
+function render(shape,gk){const key=shape+gk;if(cache[key])return cache[key];
+const S=SH[shape],W=600,cv=document.createElement('canvas');cv.width=cv.height=W;const x=cv.getContext('2d');
+const e=S.e*PI/180,ce=cos(e),se=sin(e),H=S.H;let mr=0;for(let t=0;t<=1;t+=.02)mr=Math.max(mr,S.r(t));
+const span=H*ce+2*mr*se;const sc=Math.min(1,466/Math.max(span,2*mr+(S.h?S.h[2]*1.6:0)))*(W/720)/(W/720);
+const R=t=>S.r(t)*sc,HH=H*sc;const cx=W/2-(S.h?S.h[2]*sc*.35:0);const baseY=W/2+span*sc/2-mr*sc*se;
+const r0=R(0);const g=x.createRadialGradient(cx+18,baseY+6,4,cx+18,baseY+6,r0*1.5);g.addColorStop(0,'rgba(46,38,32,.32)');g.addColorStop(1,'rgba(46,38,32,0)');
+x.save();x.translate(cx+18,baseY+6);x.scale(1,Math.max(.22,se*1.1));x.translate(-(cx+18),-(baseY+6));x.fillStyle=g;x.beginPath();x.arc(cx+18,baseY+6,r0*1.5,0,7);x.fill();x.restore();
+const img=x.getImageData(0,0,W,W),d=img.data;
+const gl=hex(GL[gk][1]).map(v=>v/255),cl=(CLAY[S.clay||(gk==='barro'?'terra':'gres')]).map(v=>v/255);const glossy=gk==='carbon'||gk==='cobalto'||gk==='miel'?1:gk==='barro'?.8:.6;
+const V=[0,se,ce];const Hv=[L[0]+V[0],L[1]+V[1],L[2]+V[2]];const hl=Math.hypot(...Hv);Hv.forEach((v,i)=>Hv[i]=v/hl);
+const put=(px,py,c)=>{px|=0;py|=0;if(px<0||py<0||px>=W||py>=W)return;const i=(py*W+px)*4;d[i]=c[0]*255;d[i+1]=c[1]*255;d[i+2]=c[2]*255;d[i+3]=255};
+const shade=(n,base,glz,t,phi,rr,hx,hy)=>{const dif=Math.max(0,n[0]*L[0]+n[1]*L[1]+n[2]*L[2]);const sp=glz?glossy*pw(Math.max(0,n[0]*Hv[0]+n[1]*Hv[1]+n[2]*Hv[2]),glossy>.8?60:26)*(glossy>.8?.9:.35):0;
+const fr=pw(1-Math.max(0,n[0]*V[0]+n[1]*V[1]+n[2]*V[2]),3)*.12;const ring=1+.03*sin(t*HH*.16);const spk=(hx!=null?hash(hx,hy):hash(Math.floor(t*HH*.8),Math.floor(phi*rr*.8)))<(S.clay==='terra'?.002:.007)?.45:1;
+const k=(.36+.72*dif)*ring*spk;return [Math.min(1,base[0]*k+sp+fr),Math.min(1,base[1]*k+sp+fr),Math.min(1,base[2]*k+sp+fr)]};
+const dr=t=>(R(Math.min(1,t+.002))-R(Math.max(0,t-.002)))/(.004*HH);const stp=t=>.7/Math.max(HH,Math.abs(dr(t))*HH,1);const vis=n=>n[0]*V[0]+n[1]*V[1]+n[2]*V[2]>-.02;
+if(S.h){const [tt,tb,w,tr]=S.h;const ht=tt*HH,hb=tb*HH;for(let s=0;s<=1;s+=.006){const h=hb+(ht-hb)*s;const tx=R(h/HH)+w*sc*sin(PI*s)*.95;const X=cx+tx,Y=baseY-h*ce;const rad=tr*sc*1.15;
+for(let a=-rad;a<=rad;a+=.9)for(let b=-rad;b<=rad;b+=.9){const q=(a*a+b*b)/(rad*rad);if(q>1)continue;const nz=Math.sqrt(1-q);const n=[a/rad,-b/rad,nz];const c=shade(n,gl,1,h/HH,s*3,40);put(X+a,Y+b,c)}}}
+const glazed=(t,phi)=>t>S.g0+.018*sin(phi*7+t*9);
+const colAt=(t,phi,inner)=>{let base=gl;let gz=1;if(!inner&&!glazed(t,phi)){base=cl;gz=0}else if(!inner&&t<S.g0+.07){const k=1-.16*(1-(t-S.g0)/.07);base=[gl[0]*k,gl[1]*k,gl[2]*k]}
+if(t>.975){base=[base[0]*.7+cl[0]*.3,base[1]*.7+cl[1]*.3,base[2]*.7+cl[2]*.3]}return [base,gz]};
+if(S.open){const th=Math.max(5,R(1)*.07);const ri=t=>Math.max(0,R(t)-th);const tf=S.fl;
+const fillCol=S.soil?[.24,.17,.12]:S.wax?[.93,.89,.8]:null;
+const fr=ri(tf),fy=baseY-tf*HH*ce;for(let rho=0;rho<=fr;rho+=.8)for(let ph=0;ph<2*PI+1/Math.max(rho,1);ph+=1/Math.max(rho,1)){const X=cx+rho*sin(ph),Y=fy+rho*se*cos(ph);
+const base=fillCol||gl;const n=[0,1,0];let c=shade(n,base,!fillCol,tf,ph,rho,Math.floor(X*1.3),Math.floor(Y*1.3));if(fillCol&&S.soil&&hash(Math.floor(X/3),Math.floor(Y/3))<.3)c=c.map(v=>v*.7);if(!fillCol&&(S.e<20))c=c.map(v=>v*.45);put(X,Y,c)}
+if(S.wax){for(let a=-5;a<=5;a++)for(let b=-26;b<=0;b++)put(cx+a*.6,fy+b,[.2,.17,.14])}
+for(let t=tf;t<=1;t+=stp(t)){const rr=ri(t),h=t*HH,yc=baseY-h*ce;const slope=dr(t);const dp=.8/Math.max(rr,1);
+for(let ph=0;ph<2*PI+dp;ph+=dp){const sx=sin(ph),cz=cos(ph);let n=[-sx,slope,-cz];const nl=Math.hypot(...n);n=n.map(v=>v/nl);if(!vis(n))continue;let c=S.g0>1?shade(n,cl,0,t,ph,rr):shade(n,gl,1,t,ph,rr);const depth=S.e<20?.5+.5*(t-tf)/(1-tf):.75+.25*(t-tf)/(1-tf);c=c.map(v=>v*depth);put(cx+rr*sx,yc+rr*se*cz,c)}}}
+for(let t=0;t<=1;t+=stp(t)){const rr=R(t),h=t*HH,yc=baseY-h*ce;const slope=dr(t);const dp=.75/Math.max(rr,1);
+for(let ph=-PI/2;ph<=PI/2;ph+=dp){const sx=sin(ph),cz=cos(ph);let n=[sx,-slope,cz];const nl=Math.hypot(...n);n=n.map(v=>v/nl);if(!vis(n))continue;const [base,gz]=colAt(t,ph,0);put(cx+rr*sx,yc+rr*se*cz,shade(n,base,gz,t,ph,rr))}}
+if(S.open){const th=Math.max(5,R(1)*.07);const rt=R(1),yc=baseY-HH*ce;for(let q=0;q<=th;q+=.6){const rr=rt-q;for(let ph=0;ph<2*PI+.6/rr;ph+=.6/rr){const sx=sin(ph),cz=cos(ph);const [base]=colAt(1,ph,0);const c=shade([0,1,0],[base[0]*.92+cl[0]*.08,base[1]*.92+cl[1]*.08,base[2]*.92+cl[2]*.08],S.g0>1?0:1,1,ph,rr);put(cx+rr*sx,yc+rr*se*cz,c)}}}
+x.putImageData(img,0,0);const o=document.createElement('canvas');o.width=o.height=360;const ox=o.getContext('2d');ox.imageSmoothingQuality='high';ox.drawImage(cv,0,0,360,360);
+return cache[key]=o.toDataURL('image/png')}
+const pic=(p,g,cls='',lazy)=>`<img class="${cls}" ${lazy?`data-r="${p.s}|${g}" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="`:`src="${render(p.s,g)}"`} alt="${p.n}, esmalte ${GL[g][0].toLowerCase()}" width="360" height="360">`;
+const eur=n=>n.toFixed(2).replace('.',',')+' €';const pr=p=>p.o||p.p;let coupon=false;
+let cat='all',sort='r';const sel={};P.forEach(p=>sel[p.id]=p.g[0]);const cart=[];
+function card(p,i){return `<article class="pc" style="animation-delay:${i*40}ms"><button class="pv" type="button" data-q="${p.id}" aria-label="Vista rápida de ${p.n}">${pic(p,sel[p.id],'',1)}${p.u?'<span class="bdg u">Pieza única</span>':p.st<=3?`<span class="bdg">Quedan ${p.st}</span>`:''}${p.o?`<span class="bdg ofb">−${Math.round((1-p.o/p.p)*100)} %</span>`:''}<span class="qv">Vista rápida</span></button>
+<div class="pi"><div class="r"><h3>${p.n}</h3><span class="pr">${p.o?`<em>${eur(p.o)}</em><s>${eur(p.p)}</s>`:eur(p.p)}</span></div><p class="spec">${p.sz}</p>
+${pr(p)>20?'<p class="promo">2 piezas −8 € · 4 piezas −20 €</p>':''}
+${p.g.length>1?`<div class="dots">${p.g.map(g=>`<button type="button" data-cg="${p.id}:${g}" aria-pressed="${g===sel[p.id]}" style="background:${GL[g][1]}" aria-label="Esmalte ${GL[g][0]}"></button>`).join('')}</div>`:''}
+<p class="ok">${p.dec?'<span class="no">Decorativo, no apto para alimentos</span>':`<span>${p.lv?'✓ Lavavajillas':''}</span><span>${p.mw?'✓ Microondas':''}</span>`}</p>
+<button class="add" type="button" data-a="${p.id}">Añadir al carrito</button></div></article>`}
+function grid(){$('fil').innerHTML=CATS.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]===cat}">${c[1]}</button>`).join('');
+let Ls=P.filter(p=>cat==='all'||(cat==='ofe'?p.o:p.c===cat));if(sort==='a')Ls=[...Ls].sort((a,b)=>pr(a)-pr(b));if(sort==='d')Ls=[...Ls].sort((a,b)=>pr(b)-pr(a));
+$('grid').innerHTML=Ls.map(card).join('');queue()}
+let qt=null;function queue(){clearTimeout(qt);const im=document.querySelector('#ofg img[data-r],#grid img[data-r]');if(!im)return;qt=setTimeout(()=>{const [s,g]=im.dataset.r.split('|');im.src=render(s,g);im.removeAttribute('data-r');im.classList.add('ld');queue()},0)}
+$('fil').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;grid()}});
+$('sort').addEventListener('change',e=>{sort=e.target.value;grid()});
+function add(id,q=1,btn){const p=P.find(x=>x.id===id);const g=sel[id];const ex=cart.find(x=>x.id===id&&x.g===g);const have=cart.filter(x=>x.id===id).reduce((s,x)=>s+x.q,0);
+if(have+q>p.st){toast(btn,`Solo quedan ${p.st}`);return}
+ex?ex.q+=q:cart.push({id,g,q});draw();const b=$('cnt');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');
+if(btn){btn.textContent='✓ Añadido';btn.classList.add('done');setTimeout(()=>{btn.textContent='Añadir al carrito';btn.classList.remove('done')},1400)}}
+function toast(btn,t){if(!btn)return;const o=btn.textContent;btn.textContent=t;setTimeout(()=>btn.textContent=o,1400)}
+function draw(){const n=cart.reduce((s,x)=>s+x.q,0);$('cnt').textContent=n;const gross=cart.reduce((s,x)=>s+x.q*pr(P.find(p=>p.id===x.id)),0);const save=cart.reduce((s,x)=>{const p=P.find(q=>q.id===x.id);return s+x.q*(p.p-pr(p))},0);const elig=cart.reduce((s,x)=>{const p=P.find(q=>q.id===x.id);return s+(pr(p)>20?x.q:0)},0);const promo=elig>=4?20:elig>=2?8:0;const afterP=gross-promo;const disc=coupon?Math.round(afterP*10)/100:0;const sub=afterP-disc;
+const free=60,env=sub===0?0:sub>=free?0:4.9;
+$('fsh').innerHTML=sub>=free?'¡Tienes el envío gratis!<i><span style="width:100%"></span></i>':`Te faltan <b>${eur(free-sub)}</b> para el envío gratis<i><span style="width:${sub/free*100}%"></span></i>`;
+$('items').innerHTML=cart.length?cart.map((x,i)=>{const p=P.find(q=>q.id===x.id);return `<div class="it"><div class="th">${pic(p,x.g)}</div><div><h3>${p.n}</h3><small>Esmalte ${GL[x.g][0].toLowerCase()}</small><div class="qty"><button type="button" data-m="${i}" aria-label="Quitar una">−</button><span>${x.q}</span><button type="button" data-p="${i}" aria-label="Añadir una">+</button></div></div><div><p class="pr">${p.o?`<s>${eur(p.p*x.q)}</s><br>`:''}${eur(pr(p)*x.q)}</p><button class="rm" type="button" data-r="${i}">Quitar</button></div></div>`}).join(''):'<p class="emp">Tu carrito está vacío.<br>Las piezas te esperan en la tienda.</p>';
+$('sub').textContent=eur(gross);$('dsc').hidden=!coupon||!gross;$('dscv').textContent='−'+eur(disc);$('sav').hidden=!(save+disc+promo);$('savv').textContent=eur(save+disc+promo);$('pro').hidden=!promo;$('prol').textContent=`Promo ${elig>=4?'4':'2'} piezas de más de 20 €`;$('prov').textContent='−'+eur(promo);$('phint').textContent=!cart.length?'':elig===0?'Llévate 2 piezas de más de 20 € y ahorra 8 €; con 4, ahorras 20 €.':elig===1?'Añade 1 pieza más de más de 20 € y ahorras 8 €.':elig<4?`Añade ${4-elig} ${4-elig===1?'pieza':'piezas'} más de más de 20 € y ahorras 20 € en vez de 8 €.`:'¡Tienes el ahorro máximo de 20 €!';$('env').textContent=sub===0?'—':env===0?'Gratis':eur(env);$('tot').textContent=eur(sub+env);
+const d=new Date();const addW=(dt,k)=>{const r=new Date(dt);let c=0;while(c<k){r.setDate(r.getDate()+1);if(r.getDay()%6)c++}return r};const fd=x=>x.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+$('eta').textContent=sub?`Si lo pides hoy, llega entre el ${fd(addW(d,2))} y el ${fd(addW(d,4))}. Devolución gratis en 30 días.`:'';$('checkout').disabled=!sub;$('msg').classList.remove('on')}
+document.addEventListener('click',e=>{const cg=e.target.closest('[data-cg]');if(cg){const [id,g]=cg.dataset.cg.split(':');sel[id]=g;const art=cg.closest('.pc');const p=P.find(x=>x.id===+id);const im=art.querySelector('.pv img');im.src=render(p.s,g);im.removeAttribute('data-r');im.classList.add('ld');art.querySelectorAll('.dots button').forEach(b=>b.setAttribute('aria-pressed',b===cg));return}
+const a=e.target.closest('[data-a]');if(a){add(+a.dataset.a,1,a);return}
+const q=e.target.closest('[data-q]');if(q){openQV(+q.dataset.q);return}});
+$('items').addEventListener('click',e=>{const t=e.target;let i;
+if((i=t.dataset.p)!=null){const x=cart[+i];const p=P.find(y=>y.id===x.id);const have=cart.filter(y=>y.id===x.id).reduce((s,y)=>s+y.q,0);if(have<p.st)x.q++}
+else if((i=t.dataset.m)!=null){cart[+i].q--;if(!cart[+i].q)cart.splice(+i,1)}
+else if((i=t.dataset.r)!=null)cart.splice(+i,1);else return;draw()});
+const drw=$('drw'),ov=$('ov');const open=()=>{drw.classList.add('on');ov.classList.add('on');drw.setAttribute('aria-hidden','false');$('closeCart').focus()};const close=()=>{drw.classList.remove('on');ov.classList.remove('on');drw.setAttribute('aria-hidden','true')};
+$('openCart').onclick=open;$('closeCart').onclick=close;ov.onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('checkout').onclick=()=>$('msg').classList.add('on');
+const qv=$('qv');let qq=1;
+function openQV(id){const p=P.find(x=>x.id===id);qq=1;
+const rd=()=>{$('qvc').innerHTML=`<div class="im">${pic(p,sel[id])}</div><div class="tx"><button class="x" type="button" id="qx" aria-label="Cerrar">×</button>
+<p class="kick" style="margin:0">${CATS.find(c=>c[0]===p.c)[1]}</p><h2>${p.n}</h2><p class="pr">${p.o?`<s style="color:var(--mut);font-size:.7em">${eur(p.p)}</s> ${eur(p.o)} <span class="bdg ofb" style="position:static;vertical-align:middle">−${Math.round((1-p.o/p.p)*100)} %</span>`:eur(p.p)}</p><p class="d">${DESC[p.id]||''}</p>
+${p.g.length>1?`<div><p style="font-size:14px;color:var(--mut);margin-bottom:8px">Esmalte: <b style="color:var(--ink)">${GL[sel[id]][0]}</b></p><div class="sw">${p.g.map(g=>`<button type="button" data-g="${g}" aria-pressed="${g===sel[id]}" style="background:${GL[g][1]}" aria-label="${GL[g][0]}"></button>`).join('')}</div></div>`:''}
+${pr(p)>20?'<p class="promo" style="font-size:14px">Promo: llévate 2 piezas de más de 20 € y ahorra 8 €; con 4, ahorras 20 €.</p>':''}<dl><dt>Medidas</dt><dd>${p.sz}</dd><dt>Cuidados</dt><dd>${p.dec?'Decorativo, no apto para alimentos':'Apto para '+[p.lv?'lavavajillas':'',p.mw?'microondas':''].filter(Boolean).join(' y ')}</dd><dt>Disponibles</dt><dd>${p.u?'Pieza única':p.st+' unidades'}</dd></dl>
+<div class="qa">${p.u?'':`<div class="qty"><button type="button" id="qm" aria-label="Menos">−</button><span id="qn">${qq}</span><button type="button" id="qp" aria-label="Más">+</button></div>`}<button class="btn cl" type="button" id="qadd">Añadir al carrito</button></div>
+<p style="font-size:13px;color:var(--mut)">Envío 4,90 €, gratis desde 60 €. Llega en 2–4 días laborables.</p></div>`};
+rd();qv.showModal();
+qv.onclick=e=>{const t=e.target;if(t===qv||t.id==='qx'){qv.close();return}
+const g=t.closest('[data-g]');if(g){sel[id]=g.dataset.g;rd();grid();return}
+if(t.id==='qm'){qq=Math.max(1,qq-1);$('qn').textContent=qq}if(t.id==='qp'){qq=Math.min(p.st,qq+1);$('qn').textContent=qq}
+if(t.id==='qadd'){add(id,qq,t);setTimeout(()=>{qv.close();open()},500)}}}
+const DESC={1:'Taza de desayuno con asa cómoda y borde fino. Esmalte satinado.',2:'Para café o té, se sujeta con las dos manos y mantiene el calor.',13:'Pequeña y con buen peso, para el espresso de cada mañana.',14:'Vaso sin asa para agua, vino o zumo.',15:'Para los que desayunan sin prisa: cabe un café grande con leche.',12:'Dos tazas pequeñas para el café de la tarde.',3:'Para yogur, sopas o ensaladas. Interior esmaltado y base sin esmaltar.',4:'Hondo y generoso, para ramen, poke o pasta.',16:'Para aceitunas, frutos secos o salsas.',17:'Grande y abierta, para ensaladas y para servir al centro de la mesa.',5:'Borde irregular, como la orilla del mar.',6:'La versión pequeña del Orilla, para postres y entrantes.',18:'Para cremas, legumbres y pasta.',19:'Esmalte con reflejos y borde sin esmaltar.',7:'Para servir al centro de la mesa. No apta para microondas por su tamaño.',8:'Para agua o vino, con pico que no gotea.',20:'Para aceite o vinagre, con boca estrecha para dosificar.',9:'Pieza única torneada en dos partes. Solo decorativa.',10:'Cuello estrecho para una sola rama o flor seca.',21:'Inspirada en las tinajas coreanas de luna. Pieza única.',22:'Para una flor o una rama pequeña.',11:'Barro sin esmaltar, con agujero de drenaje y plato a juego.',23:'Para plantas de interior grandes, con plato a juego.',24:'Cuenco de cerámica con vela de cera de soja. Cuando se acaba, sirve como cuenquito.'};
+$('ofg').innerHTML=P.filter(p=>p.o).slice(0,4).map(card).join('');grid();draw();
+$('cpf').addEventListener('submit',e=>{e.preventDefault();const v=$('cpi').value.trim().toUpperCase();if(v==='BARRO10'){coupon=true;$('cpm').textContent='Código aplicado: 10 % de descuento.';draw()}else{$('cpm').textContent=v?'Ese código no es válido.':'Escribe un código.'}});
+const endW=()=>{const n=new Date();const e=new Date(n);e.setDate(n.getDate()+((7-n.getDay())%7));e.setHours(23,59,59,999);return e};const tick=()=>{let s=Math.max(0,Math.floor((endW()-new Date())/1000));const D=Math.floor(s/86400);s%=86400;const H=Math.floor(s/3600);s%=3600;const M=Math.floor(s/60);const S=s%60;$('cd').innerHTML=[[D,'días'],[H,'horas'],[M,'min'],[S,'seg']].map(x=>`<div><b>${String(x[0]).padStart(2,'0')}</b><small>${x[1]}</small></div>`).join('')};tick();setInterval(tick,1000);
+const hv=$('heroImg');if(hv)hv.src=render('amph','barro');
+const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}},{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%5)*90+'ms';io.observe(el)});
+}
+</script>
+</body>
+</html>

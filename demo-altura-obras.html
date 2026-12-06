@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altura Obras · Diseño de muestra</title>
+<meta name="description" content="Diseño de muestra de StudioWebs: web para una empresa de reformas con comparador antes y después, calculadora de presupuesto por partidas y cronograma de obra.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: directo, serio y sin rodeos, como un buen jefe de obra
+   IDEA: el plano técnico de la obra: medidas, partidas y fechas a la vista
+   PICTURE: un plano que se dibuja solo, con cotas amarillas
+   COLOUR and TYPE: grafito #1d1f22, amarillo obra #ffd23f, hormigón #ecebe6; Archivo ancho y pesado
+   LAYOUT: bandas oscuras y claras alternas; herramientas interactivas como protagonistas */
+:root{color-scheme:light;--g:#1d1f22;--g2:#2a2d31;--y:#ffd23f;--c:#ecebe6;--c2:#f6f5f1;--ink:#1d1f22;--mut:#5b5f66;--line:rgba(29,31,34,.14);--lineD:rgba(255,255,255,.12)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--c);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:800;font-stretch:125%;letter-spacing:-.02em;line-height:1;text-wrap:balance;text-transform:uppercase}
+a{color:inherit}html{scroll-behavior:smooth;scroll-padding-top:80px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}.band{padding:clamp(64px,9vw,120px) 0}.dark{background:var(--g);color:#f2f1ec}.dark .mut{color:#a9adb3}
+.kick{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:14px;margin-bottom:18px}.kick::before{content:"";width:28px;height:4px;background:var(--y)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;font:700 15px Archivo,sans-serif;font-stretch:110%;text-decoration:none;border:0;cursor:pointer;background:var(--y);color:var(--g);border-radius:4px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 var(--g)}.dark .btn:hover{box-shadow:3px 3px 0 #fff}.btn.ol{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.demo{background:var(--y);color:var(--g);font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+.hd{position:sticky;top:0;z-index:40;background:var(--g);color:#fff;border-bottom:1px solid var(--lineD)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{display:flex;align-items:stretch;text-decoration:none;font-weight:900;font-stretch:125%;font-size:17px;letter-spacing:-.01em}.logo span{padding:6px 9px;background:var(--y);color:var(--g)}.logo b{padding:6px 9px;border:2px solid var(--y);font-weight:900}
+.nv{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}.nv a.l{text-decoration:none;color:#c9ccd1}.nv a.l:hover{color:var(--y)}.nv .btn{min-height:44px;padding:0 18px}
+@media(max-width:860px){.nv a.l{display:none}}
+</style>
+<div class="demo">Diseño de muestra creado por StudioWebs. Empresa ficticia: nombres, precios y proyectos son de ejemplo.</div>
+<header class="hd"><div class="wrap">
+<a class="logo" href="#top" aria-label="Altura Obras, inicio"><span>ALTURA</span><b>OBRAS</b></a>
+<nav class="nv" aria-label="Principal"><a class="l" href="#servicios">Servicios</a><a class="l" href="#antes-despues">Antes y después</a><a class="l" href="#calculadora">Calculadora</a><a class="l" href="#plazos">Plazos</a><a class="btn" href="#calculadora">Calcula tu reforma</a></nav>
+</div></header>
+
+<main id="top">
+<style>
+.hero{background:var(--g);color:#f2f1ec;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--lineD) 1px,transparent 1px),linear-gradient(90deg,var(--lineD) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 95%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,5.2vw,74px);margin-bottom:24px}.hero h1 em{font-style:normal;color:var(--y)}
+.hero .sub{color:#c3c6cb;font-size:19px;max-width:44ch;margin-bottom:30px}.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.prom{display:flex;flex-wrap:wrap;gap:8px}.prom span{border:1px solid var(--lineD);padding:8px 12px;font-size:14px;color:#dfe1e4;display:inline-flex;gap:8px;align-items:center}.prom span::before{content:"";width:8px;height:8px;background:var(--y)}
+.plan{width:100%;aspect-ratio:1/1;max-height:540px}.plan .w{fill:none;stroke:#f2f1ec;stroke-width:6;stroke-linecap:square;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s .2s cubic-bezier(.6,.1,.2,1) forwards}
+.plan .t{fill:none;stroke:#8d9198;stroke-width:2;stroke-dasharray:500;stroke-dashoffset:500;animation:draw 1.8s 1.4s ease forwards}
+.plan .dim{stroke:var(--y);stroke-width:2;opacity:0;animation:fdin .6s 2.4s forwards}.plan text{font:700 15px Archivo,system-ui,sans-serif;font-stretch:110%;fill:var(--y);opacity:0;animation:fdin .6s 2.6s forwards}
+.plan .rm{font:600 14px Archivo,system-ui,sans-serif;fill:#c3c6cb;animation-delay:2.9s}
+.plan .door{fill:none;stroke:#8d9198;stroke-width:2;opacity:0;animation:fdin .6s 2.2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fdin{to{opacity:1}}
+</style>
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+<div class="rv"><p class="kick">Reformas integrales, cocinas y baños</p>
+<h1 id="h1">Tu reforma, con precio y fecha <em>cerrados.</em></h1>
+<p class="sub">Presupuesto por partidas, fecha de entrega en el contrato y un parte semanal con fotos de tu obra. Sin sorpresas.</p>
+<div class="cta"><a class="btn" href="#calculadora">Calcula tu reforma →</a><a class="btn ol" href="#antes-despues">Ver antes y después</a></div>
+<div class="prom"><span>Presupuesto por partidas</span><span>Fecha en el contrato</span><span>Parte semanal con fotos</span></div></div>
+<svg class="plan" viewBox="0 0 520 520" role="img" aria-label="Plano de una vivienda dibujándose, con sus medidas">
+<path class="w" d="M60 80H460V440H60ZM60 260H250M250 80V200M250 250V440M330 260H460"/>
+<path class="t" d="M60 80l-20-20M460 80l20-20M80 440v20M440 440v20"/>
+<path class="door" d="M250 200a50 50 0 0 1 50 50M250 260h0M330 260a40 40 0 0 0-40-40"/>
+<g class="dim"><path d="M60 40H460M60 32v16M460 32v16"/><path d="M490 80V440M482 80h16M482 440h16"/></g>
+<text x="232" y="30">12,40 m</text><text x="500" y="266" transform="rotate(90 500 266)">9,80 m</text>
+<text class="rm" x="120" y="175">SALÓN</text><text class="rm" x="320" y="175">COCINA</text><text class="rm" x="120" y="355">DORMITORIO</text><text class="rm" x="360" y="355">BAÑO</text>
+</svg>
+</div></section>
+
+<style>
+.sv h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:36px;max-width:16ch}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}@media(max-width:860px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.sg{grid-template-columns:minmax(0,1fr)}}
+.sc{background:var(--c2);padding:28px 24px;position:relative;overflow:hidden;transition:color .35s}.sc::before{content:"";position:absolute;inset:0;background:var(--y);transform:translateY(101%);transition:transform .45s cubic-bezier(.2,.7,.2,1);z-index:0}
+.sc:hover::before{transform:none}.sc>*{position:relative}.sc svg{width:44px;height:44px;margin-bottom:22px;stroke:var(--g);fill:none;stroke-width:2}
+.sc h3{font-size:22px;margin-bottom:8px}.sc p{color:var(--mut);font-size:15px}.sc:hover p{color:var(--g)}
+</style>
+<section class="band sv" id="servicios" aria-labelledby="sv-t"><div class="wrap">
+<p class="kick rv">Servicios</p><h2 id="sv-t" class="rv">Todo lo que tu casa necesita. Un solo equipo.</h2>
+<div class="sg rv" id="sg"></div>
+</div></section>
+
+<style>
+.ba .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:center}@media(max-width:900px){.ba .wrap{grid-template-columns:minmax(0,1fr)}}
+.ba h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:18px}.ba p.mut{font-size:18px;margin-bottom:22px}
+.ba dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:0;font-size:15px}.ba dt{color:var(--y);font-weight:700}.ba dd{margin:0;color:#dfe1e4}
+.cmp{position:relative;aspect-ratio:16/11;overflow:hidden;border:2px solid var(--lineD);user-select:none;touch-action:none;cursor:ew-resize}
+.cmp svg{position:absolute;inset:0;width:100%;height:100%}.cmp .af{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .hd2{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:var(--y);pointer-events:none}
+.cmp .hd2::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--y);color:var(--g);display:grid;place-items:center;font-size:22px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.cmp .tg{position:absolute;top:14px;padding:6px 10px;font:700 13px Archivo,system-ui,sans-serif;background:var(--g);color:#fff;pointer-events:none}.cmp .tg.r{right:14px;background:var(--y);color:var(--g)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.hint{font-size:14px;color:#a9adb3;margin-top:10px}
+</style>
+<section class="band dark ba" id="antes-despues" aria-labelledby="ba-t"><div class="wrap">
+<div class="rv"><p class="kick">Antes y después</p><h2 id="ba-t">Desliza y mira el cambio.</h2>
+<p class="mut">Cocina de 10 m² en un piso de los años 80. Cada proyecto, con lo que se hizo y lo que tardó.</p>
+<dl><dt>Problema</dt><dd>Muebles sin espacio, luz pobre y azulejo hasta el techo.</dd><dt>Solución</dt><dd>Distribución en L, muebles en grafito, encimera de madera y luz cálida.</dd><dt>Plazo</dt><dd>4 semanas, entregada en fecha.</dd></dl></div>
+<div class="rv"><div class="cmp" id="cmp">
+<svg viewBox="0 0 640 440" aria-hidden="true"><rect width="640" height="440" fill="#d8cdb0"/><rect y="300" width="640" height="140" fill="#b8a37a"/><g id="tiles"></g>
+<rect x="250" y="70" width="140" height="110" fill="#e9eef0" stroke="#8a7a58" stroke-width="8"/><path d="M320 70v110M250 125h140" stroke="#8a7a58" stroke-width="6"/>
+<g fill="#8b5a2b" stroke="#5e3b1a" stroke-width="3"><rect x="30" y="60" width="200" height="110"/><rect x="410" y="60" width="200" height="110"/><rect x="30" y="230" width="580" height="120"/></g>
+<g stroke="#5e3b1a" stroke-width="3"><path d="M130 60v110M510 60v110M130 230v120M240 230v120M350 230v120M460 230v120"/></g>
+<rect x="24" y="220" width="592" height="14" fill="#d9d2c2"/><rect x="290" y="20" width="60" height="10" fill="#f5f5f0"/><rect x="250" y="222" width="90" height="10" fill="#b0b5b8"/>
+<circle cx="110" cy="115" r="5" fill="#d9c08a"/><circle cx="150" cy="115" r="5" fill="#d9c08a"/><circle cx="490" cy="115" r="5" fill="#d9c08a"/><circle cx="530" cy="115" r="5" fill="#d9c08a"/></svg>
+<svg class="af" viewBox="0 0 640 440" aria-hidden="true"><rect width="640" height="440" fill="#f4f2ec"/><rect y="320" width="640" height="120" fill="#c69a6b"/><g stroke="#b38658" stroke-width="2"><path d="M0 350h640M0 385h640M0 420h640"/></g>
+<rect x="220" y="50" width="200" height="150" fill="#cfe3ef" stroke="#1d1f22" stroke-width="6"/><path d="M320 50v150" stroke="#1d1f22" stroke-width="4"/>
+<g fill="#2a2d31"><rect x="30" y="230" width="580" height="100"/></g><rect x="24" y="218" width="592" height="16" fill="#b98a5a"/>
+<g stroke="#3d4147" stroke-width="2"><path d="M175 234v96M320 234v96M465 234v96"/></g><g fill="#c9a060"><rect x="90" y="270" width="40" height="4"/><rect x="235" y="270" width="40" height="4"/><rect x="380" y="270" width="40" height="4"/><rect x="525" y="270" width="40" height="4"/></g>
+<rect x="40" y="110" width="150" height="8" fill="#b98a5a"/><rect x="450" y="110" width="150" height="8" fill="#b98a5a"/><rect x="60" y="80" width="26" height="30" fill="#e8e1d3"/><rect x="96" y="88" width="20" height="22" fill="#2a2d31"/><circle cx="560" cy="92" r="16" fill="#6f8f5a"/><rect x="552" y="96" width="16" height="14" fill="#c69a6b"/>
+<g stroke="#1d1f22" stroke-width="2"><path d="M160 0v40M480 0v40"/></g><g fill="#ffd23f"><path d="M140 40h40l-8 22h-24z"/><path d="M460 40h40l-8 22h-24z"/></g><g fill="#fff4c2" opacity=".5"><circle cx="160" cy="70" r="26"/><circle cx="480" cy="70" r="26"/></g>
+<rect x="270" y="210" width="80" height="10" fill="#9aa0a6"/></svg>
+<span class="tg">ANTES</span><span class="tg r">DESPUÉS</span><div class="hd2"></div>
+<input type="range" min="0" max="100" value="50" id="cmpR" aria-label="Comparar antes y después de la cocina">
+</div><p class="hint">Arrastra el círculo amarillo o usa las flechas del teclado. Ilustración de muestra.</p></div>
+</div></section>
+
+<style>
+.ca h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:12px}.ca .lead{color:var(--mut);font-size:18px;max-width:56ch;margin-bottom:34px}
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}@media(max-width:900px){.cg{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--c2);border:2px solid var(--g);padding:clamp(20px,3vw,32px)}.lb{display:block;font-weight:700;font-size:15px;margin-bottom:10px}.fs{margin-bottom:24px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}@media(max-width:480px){.seg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.seg button,.q button{min-height:52px;border:2px solid var(--g);background:transparent;font:700 15px Archivo,system-ui,sans-serif;color:var(--g);cursor:pointer;transition:background .2s}.seg button[aria-pressed=true],.q button[aria-pressed=true]{background:var(--g);color:var(--y)}
+.q{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.m2{display:flex;align-items:center;gap:16px}.m2 input{flex:1;accent-color:#1d1f22;height:28px}.m2 output{font:800 28px Archivo,system-ui,sans-serif;font-stretch:125%;min-width:4.5ch;text-align:right;white-space:nowrap}
+.ck{display:flex;align-items:center;gap:12px;min-height:44px;font-size:16px;cursor:pointer}.ck input{width:22px;height:22px;accent-color:#1d1f22}
+.res{background:var(--g);color:#f2f1ec;border-color:var(--g)}.res .lb{color:#a9adb3;font-weight:500}
+.tot{font:900 clamp(32px,3.8vw,52px)/1.05 Archivo,system-ui,sans-serif;font-stretch:125%;color:var(--y);letter-spacing:-.02em;margin:4px 0 8px}.tot span{white-space:nowrap}.tot small{font-size:.4em;color:#c3c6cb;font-weight:600}
+.wk{font-size:16px;color:#dfe1e4;margin-bottom:24px}.wk b{color:#fff}
+.bars{display:grid;gap:12px;margin-bottom:26px}.bar .r{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:5px}.bar .r b{white-space:nowrap}.bar i{display:block;height:10px;background:var(--lineD)}.bar i span{display:block;height:100%;background:var(--y);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.note{font-size:13px;color:#a9adb3;margin-top:12px}
+.wa{display:none;margin-top:16px;background:#2a2d31;border-left:4px solid var(--y);padding:14px 16px;font-size:14px;white-space:pre-line;color:#dfe1e4}.wa.on{display:block}
+</style>
+<section class="band ca" id="calculadora" aria-labelledby="ca-t"><div class="wrap">
+<p class="kick rv">Calculadora</p><h2 id="ca-t" class="rv">¿Cuánto cuesta tu reforma?</h2>
+<p class="lead rv">Elige el tipo de obra, los metros y la calidad. Te enseñamos un precio orientativo desglosado por partidas, como en nuestros presupuestos.</p>
+<div class="cg">
+<div class="box rv">
+<div class="fs"><span class="lb" id="tl">Tipo de reforma</span><div class="seg" id="tipo" role="group" aria-labelledby="tl"></div></div>
+<div class="fs"><label class="lb" for="m2">Superficie</label><div class="m2"><input type="range" id="m2"><output id="m2o"></output></div></div>
+<div class="fs"><span class="lb" id="ql">Calidad de materiales</span><div class="q" id="cal" role="group" aria-labelledby="ql"></div></div>
+<div><span class="lb">Extras</span><div id="ex"></div></div>
+</div>
+<div class="box res rv" aria-live="polite">
+<span class="lb">Precio orientativo</span><p class="tot" id="tot"></p><p class="wk" id="wk"></p>
+<div class="bars" id="bars"></div>
+<button class="btn" type="button" id="ask" style="width:100%">Pedir presupuesto exacto por WhatsApp</button>
+<div class="wa" id="wa"></div>
+<p class="note">Precios de ejemplo para esta demo, IVA no incluido. El presupuesto real se cierra tras la visita técnica.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.pz{background:var(--c2)}.pz h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:12px}.pz .lead{color:var(--mut);font-size:18px;margin-bottom:28px;max-width:56ch}
+.pt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}.pt button{min-height:46px;padding:0 18px;border:2px solid var(--g);background:none;font:700 15px Archivo,system-ui,sans-serif;cursor:pointer;color:var(--g)}.pt button[aria-pressed=true]{background:var(--g);color:var(--y)}
+.gt{border:2px solid var(--g);background:#fff}.gh,.gr{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr)}
+.gh{border-bottom:2px solid var(--g);font-size:13px;font-weight:700}.gh div:first-child{padding:10px 14px;border-right:2px solid var(--g)}.wks{display:grid;position:relative}.wks span{padding:10px 0;text-align:center;border-left:1px solid var(--line)}
+.gr{border-bottom:1px solid var(--line)}.gr:last-child{border-bottom:0}.gr .n{padding:14px;border-right:2px solid var(--g);font-weight:600;font-size:15px}.gr .tr{position:relative;background-image:linear-gradient(90deg,var(--line) 1px,transparent 1px)}
+.gr .bk{position:absolute;top:12px;bottom:12px;background:var(--y);border:2px solid var(--g);transform-origin:left;animation:gb .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes gb{from{transform:scaleX(0)}}
+.gt .end{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px;border-top:2px solid var(--g);font-weight:700;background:var(--g);color:#fff}.gt .end b{color:var(--y)}
+@media(max-width:600px){.gh,.gr{grid-template-columns:110px minmax(0,1fr)}.gr .n{font-size:13px;padding:10px}.wks span{font-size:11px}}
+</style>
+<section class="band pz" id="plazos" aria-labelledby="pz-t"><div class="wrap">
+<p class="kick rv">Plazos</p><h2 id="pz-t" class="rv">Sabes qué pasa cada semana.</h2>
+<p class="lead rv">Antes de empezar te damos el cronograma de tu obra, y cada viernes un parte con fotos por WhatsApp.</p>
+<div class="pt rv" id="pt" role="group" aria-label="Tipo de obra"></div>
+<div class="gt rv" id="gt"></div>
+</div></section>
+
+<style>
+.gz h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:36px;max-width:18ch}
+.gzg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}@media(max-width:900px){.gzg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.gzg{grid-template-columns:minmax(0,1fr)}}
+.gzg div{border-top:4px solid var(--y);padding-top:18px}.gzg h3{font-size:19px;margin-bottom:8px}.gzg p{color:#c3c6cb;font-size:15px}
+.cta2{margin-top:56px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;border:2px solid var(--y);padding:clamp(22px,3vw,36px)}
+.cta2 p{font:800 clamp(24px,3vw,36px)/1.1 Archivo,system-ui,sans-serif;font-stretch:125%;text-transform:uppercase}
+.ft{background:#141517;color:#8d9198;font-size:14px;padding:26px 0 34px}.ft .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}.ft a{color:var(--y)}
+</style>
+<section class="band dark gz" aria-labelledby="gz-t"><div class="wrap">
+<p class="kick rv">Compromisos</p><h2 id="gz-t" class="rv">Lo que firmamos contigo.</h2>
+<div class="gzg">
+<div class="rv"><h3>Precio cerrado</h3><p>El presupuesto por partidas que firmas es el que pagas. Si algo cambia, lo hablamos y lo firmas antes.</p></div>
+<div class="rv"><h3>Fecha en contrato</h3><p>La fecha de entrega va escrita en el contrato desde el primer día.</p></div>
+<div class="rv"><h3>Parte semanal</h3><p>Cada viernes, fotos y avance de tu obra por WhatsApp. Sin tener que llamar.</p></div>
+<div class="rv"><h3>Garantía por escrito</h3><p>Dos años de garantía en mano de obra, por escrito y con la factura.</p></div>
+</div>
+<div class="cta2 rv"><p>¿Hablamos de tu obra?</p><a class="btn" href="#calculadora">Calcula tu reforma →</a></div>
+</div></section>
+</main>
+<footer class="ft"><div class="wrap"><span>© 2026 Altura Obras · Empresa ficticia · Calle del Andamio, 3, Ciudad de ejemplo</span><span>Diseño de muestra creado por <a href="/">StudioWebs</a></span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const ic={int:'<path d="M4 20V10l8-6 8 6v10H4z"/><path d="M10 20v-6h4v6"/>',coc:'<rect x="3" y="11" width="18" height="9"/><path d="M3 15h18M8 4h8v4H8zM12 11V8"/>',ban:'<path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M6 12V5a2 2 0 0 1 4 0"/>',pin:'<rect x="4" y="3" width="14" height="6"/><path d="M18 6h2v5h-8v3M11 14h2v7h-2z"/>',sue:'<path d="M3 21h18M3 21l6-8M9 21l6-8M15 21l6-8M3 13h18"/>',loc:'<path d="M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18"/><path d="M9 20v-6h6v6"/>'};
+const SVC=[['int','Reforma integral','Pisos y casas completos: distribución, instalaciones y acabados.'],['coc','Cocinas','Muebles, encimera, instalaciones y alicatado, llave en mano.'],['ban','Baños','Cambio de bañera por ducha, sanitarios y revestimientos.'],['pin','Pintura y alisado','Quitamos el gotelé y dejamos las paredes lisas.'],['sue','Suelos','Tarima, porcelánico o microcemento, con nivelación.'],['loc','Locales','Adecuación de locales y oficinas con licencia.']];
+$('sg').innerHTML=SVC.map(s=>`<article class="sc"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join('');
+const tiles=[];for(let x=0;x<640;x+=40)for(let y=0;y<300;y+=40)tiles.push(`<rect x="${x}" y="${y}" width="40" height="40" fill="none" stroke="#c4b896" stroke-width="2"/>`);$('tiles').innerHTML=tiles.join('');
+const cmp=$('cmp'),cr=$('cmpR');const setX=v=>cmp.style.setProperty('--x',v+'%');cr.addEventListener('input',()=>setX(cr.value));setX(50);
+const TY={int:{n:'Integral',ph:'una reforma integral',r:[30,200,80],p:[450,650,900],w:[6,.05],bk:[['Demolición y retirada',8],['Albañilería',30],['Instalaciones',22],['Materiales y acabados',28],['Carpintería',12]]},
+coc:{n:'Cocina',ph:'reformar una cocina',r:[5,30,10],p:[700,950,1300],w:[2.5,.08],bk:[['Demolición',8],['Instalaciones',18],['Muebles y encimera',46],['Alicatado',16],['Remates',12]]},
+ban:{n:'Baño',ph:'reformar un baño',r:[3,15,5],p:[900,1200,1600],w:[2.5,.12],bk:[['Demolición',10],['Fontanería',22],['Alicatado',30],['Sanitarios',28],['Electricidad',10]]},
+pin:{n:'Pintura',ph:'pintar una vivienda',r:[30,250,80],p:[12,16,22],w:[.6,.008],bk:[['Preparación y alisado',40],['Pintura',45],['Protección y limpieza',15]]}};
+const Q=['Básica','Media','Alta'];const EX=[['el','Renovar instalación eléctrica',{int:40,coc:900,ban:600,pin:0}],['fo','Renovar fontanería',{int:28,coc:1100,ban:900,pin:0}],['ve','Cambiar ventanas',{int:2600,coc:650,ban:450,pin:0}]];
+let t='coc',q=1;const ex=new Set();
+const eur=n=>Math.round(n/50)*50;const f=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €';
+function ui(){$('tipo').innerHTML=Object.entries(TY).map(([k,v])=>`<button type="button" data-t="${k}" aria-pressed="${k===t}">${v.n}</button>`).join('');
+$('cal').innerHTML=Q.map((x,i)=>`<button type="button" data-q="${i}" aria-pressed="${i===q}">${x}</button>`).join('');
+const T=TY[t];const m=$('m2');m.min=T.r[0];m.max=T.r[1];m.value=T.r[2];m.step=1;
+$('ex').innerHTML=EX.filter(e=>e[2][t]).map(e=>`<label class="ck"><input type="checkbox" data-e="${e[0]}" ${ex.has(e[0])?'checked':''}> ${e[1]}</label>`).join('')||'<p style="color:var(--mut);font-size:15px">Sin extras para este tipo de obra.</p>';calc()}
+function calc(){const T=TY[t];const m=+$('m2').value;$('m2o').textContent=m+' m²';
+let base=m*T.p[q];let extra=0;for(const e of EX)if(ex.has(e[0])&&e[2][t])extra+=t==='int'&&e[0]!=='ve'?e[2][t]*m:e[2][t];
+const tot=base+extra;$('tot').innerHTML=`<span>${f(eur(tot*.9))}</span> <small>a</small> <span>${f(eur(tot*1.1))}</span>`;
+const wks=Math.max(1,Math.round((T.w[0]+m*T.w[1])*2)/2);$('wk').innerHTML=`Duración estimada: <b>${String(wks).replace('.',',')} semanas</b>`;
+const parts=T.bk.map(b=>[b[0],tot*b[1]/100,b[1]]);const mx=Math.max(...parts.map(p=>p[2]));
+$('bars').innerHTML=parts.map(p=>`<div class="bar"><div class="r"><span>${p[0]}</span><b>${f(eur(p[1]))}</b></div><i><span style="width:${p[2]/mx*100}%"></span></i></div>`).join('');
+$('wa').classList.remove('on');return {tot,m,wks}}
+$('tipo').addEventListener('click',e=>{const b=e.target.closest('button');if(b){t=b.dataset.t;ui()}});
+$('cal').addEventListener('click',e=>{const b=e.target.closest('button');if(b){q=+b.dataset.q;$('cal').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));calc()}});
+$('m2').addEventListener('input',calc);
+$('ex').addEventListener('change',e=>{const c=e.target.closest('input');if(!c)return;c.checked?ex.add(c.dataset.e):ex.delete(c.dataset.e);calc()});
+$('ask').addEventListener('click',()=>{const r=calc();const xs=EX.filter(e=>ex.has(e[0])&&e[2][t]).map(e=>e[1].toLowerCase());
+$('wa').textContent=`En la web real se abriría WhatsApp con este mensaje:\n\n«Hola, quiero presupuesto para ${TY[t].ph} de ${r.m} m², calidad ${Q[q].toLowerCase()}${xs.length?', con '+xs.join(' y '):''}. La calculadora me da entre ${f(eur(r.tot*.9))} y ${f(eur(r.tot*1.1))}.»`;$('wa').classList.add('on')});
+ui();
+const GT={int:{n:'Integral',w:11,ph:[['Demolición',0,2],['Instalaciones',2,3],['Albañilería',3,4],['Carpintería',6,2],['Pintura',8,2],['Limpieza y entrega',10,1]]},coc:{n:'Cocina',w:4,ph:[['Demolición',0,.5],['Instalaciones',.5,1],['Alicatado',1.5,1],['Muebles y encimera',2.5,1],['Remates y entrega',3.5,.5]]},ban:{n:'Baño',w:3,ph:[['Demolición',0,.5],['Fontanería y electricidad',.5,.75],['Alicatado',1.25,1],['Sanitarios y mampara',2.25,.5],['Limpieza y entrega',2.75,.25]]}};
+let gk='coc';
+function gantt(){$('pt').innerHTML=Object.entries(GT).map(([k,v])=>`<button type="button" data-g="${k}" aria-pressed="${k===gk}">${v.n}</button>`).join('');const G=GT[gk];
+const cols=`grid-template-columns:repeat(${G.w},minmax(0,1fr))`;
+$('gt').innerHTML=`<div class="gh"><div>Fase</div><div class="wks" style="${cols}">${Array.from({length:G.w},(_,i)=>`<span>S${i+1}</span>`).join('')}</div></div>`+G.ph.map((p,i)=>`<div class="gr"><div class="n">${p[0]}</div><div class="tr" style="background-size:${100/G.w}% 100%"><span class="bk" style="left:${p[1]/G.w*100}%;width:${p[2]/G.w*100}%;animation-delay:${i*.12}s"></span></div></div>`).join('')+`<div class="end"><span>Entrega</span><b>Semana ${G.w}, por contrato</b></div>`}
+gantt();$('pt').addEventListener('click',e=>{const b=e.target.closest('button');if(b){gk=b.dataset.g;gantt()}});
+const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}},{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+}
+</script>
+</body>
+</html>
